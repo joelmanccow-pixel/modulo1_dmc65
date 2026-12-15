@@ -14,4 +14,4 @@ lista = list(range(inicio_lista, fin_lista))
 
 st.write(lista)
 
-st.sidebar.selectbox(["M1","M2","M3"])
+st.sidebar.selectbox("Selecciona un modulo",["M1","M2","M3"])
