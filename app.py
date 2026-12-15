@@ -13,3 +13,5 @@ fin_lista = st.number_input("ingrese valor rango final", value = 25)
 lista = list(range(inicio_lista, fin_lista))
 
 st.write(lista)
+
+st.sidebar.selectbox(["M1","M2","M3"])
