@@ -7,11 +7,10 @@ st.write("Elaborado por: Jehnmar")
 
 st.image("Python.png", width = 300)
 
-inicio_lista = st.number_input("ingrese valor rango inicial", value = 0)
-fin_lista = st.number_input("ingrese valor rango final", value = 25)
+Modulo = st.sidebar.selectbox("Selecciona un modulo",["Listas","Arreglos","Funciones","POO"])
 
-lista = list(range(inicio_lista, fin_lista))
-
-st.write(lista)
-
-st.sidebar.selectbox("Selecciona un modulo",["Listas","Arreglos","Funciones","POO"])
+if modulo == "Listas":
+  inicio_lista = st.number_input("ingrese valor rango inicial", value = 0)
+  fin_lista = st.number_input("ingrese valor rango final", value = 25)
+  lista = list(range(inicio_lista, fin_lista))
+  st.write(lista)
