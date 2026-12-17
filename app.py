@@ -21,7 +21,7 @@ elif modulo == "Arreglos":
   step_arreglo = st.slider("Seleccionar un valor para su arreglo ",min_value = 0, max_value = 10, step =10)
   arreglo = np.arange(inicio_arreglo, fin_arreglo,step_arreglo)
   st.write(arreglo)
-  ,
+  
 elif modulo == "Funciones":
   st.write("Se encuentra en el módulo de funciones")
 else:
