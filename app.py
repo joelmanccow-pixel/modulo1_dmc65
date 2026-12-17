@@ -7,8 +7,7 @@ st.sidebar.title("Parámetros")
 st.write("Elaborado por: Jehnmar")
 
 st.image("Python.png", width = 300)
-
-Modulo = st.sidebar.selectbox("Selecciona un modulo",["Listas","Arreglos","Funciones","POO"])
+modulo = st.sidebar.selectbox("Selecciona un modulo",["Listas","Arreglos","Funciones","POO"])
 
 if modulo == "Listas":
   inicio_lista = st.number_input("ingrese valor rango inicial", value = 0)
